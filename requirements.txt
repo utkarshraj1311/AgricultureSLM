@@ -1,0 +1,11 @@
+torch
+transformers
+peft
+bitsandbytes
+trl
+pandas
+scikit-learn
+llama-cpp-python
+gradio
+datasets
+accelerate

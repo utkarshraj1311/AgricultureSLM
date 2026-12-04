@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Gradio & temporary folders
+.gradio/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+
+# Large model weights & adapters (upload to Hugging Face / Drive instead)
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.gguf
+*.onnx
+checkpoints/
+
+# Environment & OS files
+.env
+.DS_Store
+Thumbs.db
